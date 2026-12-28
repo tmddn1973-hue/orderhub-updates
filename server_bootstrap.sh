@@ -2,6 +2,8 @@
 # 서버를 처음 만들 때 '시작 스크립트(launch script)' 칸에 붙여 넣는 내용.
 # 깃허브에서 업데이트 파일을 받아 서명을 확인한 뒤에만 설치한다.
 set -eu
+# 첫 설정 코드: 처음 접속해서 비밀번호를 정할 때 이 숫자를 넣어야 한다.
+export SETUP_CODE="${SETUP_CODE:-}"
 exec >/var/log/orderhub-setup.log 2>&1
 export DEBIAN_FRONTEND=noninteractive
 apt-get update -y
