@@ -1,5 +1,5 @@
 {
-  "version": "2026122830",
+  "version": "2026122831",
   "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/main/orderhub_update.zip",
-  "note": "고객 문의 바로가기(네이버 톡톡 파트너센터, 쇼핑몰 판매자센터)"
+  "note": "현황 한 화면에 맞춤(순위 체크·공지사항 작은 버튼, 관리자 페이지 접기/펼치기), 순위 체크 새 창"
 }
