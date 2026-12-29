@@ -1,5 +1,5 @@
 {
-  "version": "2026122833",
+  "version": "2026122834",
   "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/main/orderhub_update.zip",
-  "note": "현황 한 화면, 순위 체크 새 창(등록·찾기 모양, 준비 중)"
+  "note": "주문수집 카드: 주문(파랑)·포장(주황) 칸 구분"
 }
