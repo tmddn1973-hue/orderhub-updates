@@ -1,5 +1,5 @@
 {
-  "version": "2026122836",
+  "version": "2026122837",
   "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/main/orderhub_update.zip",
-  "note": "주문수집 위쪽을 한 줄로(거래처 고르기 하나, 송장번호 양식 뺌)"
+  "note": "아래 처리 버튼 줄 정리: 한 번에 처리 하나로(체크한 주문만도 됨), 우체국 접수 전 확인 자동"
 }
