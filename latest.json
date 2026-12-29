@@ -1,5 +1,5 @@
 {
-  "version": "2026122826",
+  "version": "2026122827",
   "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/main/orderhub_update.zip",
-  "note": "한 번에 처리 버튼, 주문 찾기, 상품번호 누르면 상품 페이지, 전화번호 칸 나눔, 표 칸 선, 묶음 표시"
+  "note": "카드 합침(송장 출력·전송 전), 발송 지연 카드, 날짜 고르기(오늘·일주일·날짜), 거래처별 보기"
 }
