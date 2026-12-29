@@ -7,7 +7,15 @@ export SETUP_CODE="${SETUP_CODE:-}"
 exec >/var/log/orderhub-setup.log 2>&1
 export DEBIAN_FRONTEND=noninteractive
 apt-get update -y
-apt-get install -y python3-venv unzip curl caddy
+apt-get install -y python3-venv unzip curl gnupg
+# 우분투 22.04에는 caddy가 없어서, 그때만 caddy 공식 저장소를 추가한다.
+if ! apt-cache show caddy >/dev/null 2>&1; then
+  curl -1sLf https://dl.cloudsmith.io/public/caddy/stable/gpg.key | gpg --dearmor --yes -o /usr/share/keyrings/caddy-stable-archive-keyring.gpg
+  curl -1sLf https://dl.cloudsmith.io/public/caddy/stable/debian.deb.txt -o /etc/apt/sources.list.d/caddy-stable.list
+  chmod o+r /usr/share/keyrings/caddy-stable-archive-keyring.gpg /etc/apt/sources.list.d/caddy-stable.list
+  apt-get update -y
+fi
+apt-get install -y caddy
 mkdir -p /opt/orderhub
 cd /opt/orderhub
 python3 -m venv venv
