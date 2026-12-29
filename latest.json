@@ -1,5 +1,5 @@
 {
-  "version": "2026122834",
+  "version": "2026122835",
   "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/main/orderhub_update.zip",
-  "note": "주문수집 카드: 주문(파랑)·포장(주황) 칸 구분"
+  "note": "카드의 주문·포장 숫자를 따로 눌러 보기(포장은 한 상자끼리 묶어서)"
 }
