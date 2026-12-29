@@ -1,5 +1,5 @@
 {
-  "version": "2026122828",
+  "version": "2026122829",
   "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/main/orderhub_update.zip",
-  "note": "카드 합침, 발송 지연 카드, 날짜·거래처 보기, 처리 필요·발송 지연 설명"
+  "note": "카드 6개: 처리 필요에 전송 실패·발송 지연·발송 보류 이유 표시, 취소·반품·교환 카드"
 }
