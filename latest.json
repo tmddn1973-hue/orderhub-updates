@@ -1,5 +1,5 @@
 {
-  "version": "2026122827",
+  "version": "2026122828",
   "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/main/orderhub_update.zip",
-  "note": "카드 합침(송장 출력·전송 전), 발송 지연 카드, 날짜 고르기(오늘·일주일·날짜), 거래처별 보기"
+  "note": "카드 합침, 발송 지연 카드, 날짜·거래처 보기, 처리 필요·발송 지연 설명"
 }
