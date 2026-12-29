@@ -1,5 +1,5 @@
 {
-  "version": "2026122835",
+  "version": "2026122836",
   "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/main/orderhub_update.zip",
-  "note": "카드의 주문·포장 숫자를 따로 눌러 보기(포장은 한 상자끼리 묶어서)"
+  "note": "주문수집 위쪽을 한 줄로(거래처 고르기 하나, 송장번호 양식 뺌)"
 }
