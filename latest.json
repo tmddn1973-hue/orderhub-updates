@@ -1,5 +1,5 @@
 {
-  "version": "2026122849",
+  "version": "2026122850",
   "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/main/orderhub_update.zip",
-  "note": "우체국 송장 글자 위치·굵기 고침"
+  "note": "택배 설정: 상세주소 칸, 반품지=출고지 체크하면 바로 채움"
 }
