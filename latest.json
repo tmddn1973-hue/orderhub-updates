@@ -1,5 +1,5 @@
 {
-  "version": "2026122852",
+  "version": "2026122853",
   "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/main/orderhub_update.zip",
-  "note": "택배 설정: 공급지 코드 칸 옆 \"우체국에서 번호 가져오기\""
+  "note": "공급지 코드: 하나만 고르기, 추천을 위에, 이름 찾기, 나머지 접기"
 }
