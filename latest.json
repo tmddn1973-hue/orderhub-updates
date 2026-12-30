@@ -1,5 +1,5 @@
 {
-  "version": "2026122858",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/7152f9b2fe6fbf8ecc5ff7e315815e97ddc2b891/orderhub_update.zip",
-  "note": "송장 바코드 선명하게, QR·주문번호 위치, 택배 설정 칸 정리"
+  "version": "2026122859",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/d18a65b38efbe28263d4798af3340c396195ceac/orderhub_update.zip",
+  "note": "진짜 1건 시험: 주문 직접 넣어 우체국 접수·출력"
 }
