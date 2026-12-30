@@ -1,5 +1,5 @@
 {
-  "version": "2026122838",
+  "version": "2026122839",
   "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/main/orderhub_update.zip",
-  "note": "우체국 국내 계약소포 매뉴얼대로 접수 기능 준비(실제 접수는 잠김), 택배 설정에 공급지 코드·내용품·무게·크기와 우체국 연결 확인 추가"
+  "note": "택배 설정 저장 고침: 저장 뒤 저장된 내용이 그대로 보임, 빠진 값이 있으면 저장 안 하고 알려 줌, 같은 고객번호는 새로 안 만듦"
 }
