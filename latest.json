@@ -1,5 +1,5 @@
 {
-  "version": "2026122840",
+  "version": "2026122841",
   "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/main/orderhub_update.zip",
-  "note": "택배 설정: 수정 누르면 그 설정 창 하나만, 브라우저가 로그인 비밀번호를 키 칸에 채우지 않게, 잘못된 번호·키는 저장 안 하고 알려 줌, 키 입력됨 표시"
+  "note": "택배 설정에 우체국 시험 신청 버튼 (지어낸 받는 사람, 실제 접수 아님)"
 }
