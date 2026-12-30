@@ -1,5 +1,5 @@
 {
-  "version": "2026122851",
+  "version": "2026122852",
   "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/main/orderhub_update.zip",
-  "note": "공급지 코드: 연결 확인에서 바로 저장, 비워도 안 지워짐, 저장 안 한 입력 보관"
+  "note": "택배 설정: 공급지 코드 칸 옆 \"우체국에서 번호 가져오기\""
 }
