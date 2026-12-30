@@ -1,5 +1,5 @@
 {
-  "version": "2026122846",
+  "version": "2026122847",
   "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/main/orderhub_update.zip",
-  "note": "우체국 C형 라벨(171×110mm) 규격대로 송장 출력, 위치 맞춤 샘플 인쇄와 위치 저장"
+  "note": "우체국 송장에 QR코드(등기번호) 추가"
 }
