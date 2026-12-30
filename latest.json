@@ -1,5 +1,5 @@
 {
-  "version": "2026122848",
+  "version": "2026122849",
   "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/main/orderhub_update.zip",
-  "note": "택배 설정 저장 안 되던 문제 고침, 우체국 반품 접수 화면 추가"
+  "note": "우체국 송장 글자 위치·굵기 고침"
 }
