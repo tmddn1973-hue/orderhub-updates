@@ -1,5 +1,5 @@
 {
-  "version": "2026122841",
+  "version": "2026122842",
   "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/main/orderhub_update.zip",
-  "note": "택배 설정에 우체국 시험 신청 버튼 (지어낸 받는 사람, 실제 접수 아님)"
+  "note": "택배 설정 카드에 잘못 저장된 번호·키 표시, 왼쪽 아래 버전 표시"
 }
