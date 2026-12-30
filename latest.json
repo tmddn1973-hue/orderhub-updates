@@ -1,5 +1,5 @@
 {
-  "version": "2026122837",
+  "version": "2026122838",
   "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/main/orderhub_update.zip",
-  "note": "아래 처리 버튼 줄 정리: 한 번에 처리 하나로(체크한 주문만도 됨), 우체국 접수 전 확인 자동"
+  "note": "우체국 국내 계약소포 매뉴얼대로 접수 기능 준비(실제 접수는 잠김), 택배 설정에 공급지 코드·내용품·무게·크기와 우체국 연결 확인 추가"
 }
