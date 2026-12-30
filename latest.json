@@ -1,5 +1,5 @@
 {
-  "version": "2026122843",
+  "version": "2026122844",
   "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/main/orderhub_update.zip",
-  "note": "직원 로그인: 설정 > 직원 비밀번호. 직원은 주문수집·송장 출력·한 번에 처리·배송 조회만"
+  "note": "예전 화면이 다시 뜨지 않게, 새 버전이 나오면 \"새로 열기\" 알림, 예전 택배 설정 화면에서 온 저장은 막음"
 }
