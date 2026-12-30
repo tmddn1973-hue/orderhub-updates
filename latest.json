@@ -1,5 +1,5 @@
 {
-  "version": "2026122857",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/a73cc6da61ceb69a842bf0250530a7e4b50bb1c9/orderhub_update.zip",
-  "note": "택배 설정 화면을 가로로 (스크롤 없이)"
+  "version": "2026122858",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/7152f9b2fe6fbf8ecc5ff7e315815e97ddc2b891/orderhub_update.zip",
+  "note": "송장 바코드 선명하게, QR·주문번호 위치, 택배 설정 칸 정리"
 }
