@@ -1,5 +1,5 @@
 {
-  "version": "2026122854",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/03155c10906a697d684638186bf60f41338fcc3f/orderhub_update.zip",
-  "note": "거래처별 우체국 공급지 코드, 연결 확인 주소 새로고침 고침"
+  "version": "2026122855",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/7f8cbe584c80457bd5449687e391721749f3de77/orderhub_update.zip",
+  "note": "공급지: 쓰는 코드 하나만 보이고 나머지는 바꾸기로 접음"
 }
