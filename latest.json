@@ -1,5 +1,5 @@
 {
-  "version": "2026122859",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/d18a65b38efbe28263d4798af3340c396195ceac/orderhub_update.zip",
-  "note": "진짜 1건 시험: 주문 직접 넣어 우체국 접수·출력"
+  "version": "2026122860",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/36e9ddac278570e7a474a8f1c64656795ca96d39/orderhub_update.zip",
+  "note": "우체국 접수 두 번 막기 + 접수 확인, 케이블레이즈 1건"
 }
