@@ -1,5 +1,5 @@
 {
-  "version": "2026122856",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/a46fe9d55dd1adf8e291a5bd415e7b0a9de26f16/orderhub_update.zip",
-  "note": "공급지 코드: 고르면 카드에 바로 반영, 계약승인번호를 잘못 넣으면 막음"
+  "version": "2026122857",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/a73cc6da61ceb69a842bf0250530a7e4b50bb1c9/orderhub_update.zip",
+  "note": "택배 설정 화면을 가로로 (스크롤 없이)"
 }
