@@ -1,5 +1,5 @@
 {
-  "version": "2026122855",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/7f8cbe584c80457bd5449687e391721749f3de77/orderhub_update.zip",
-  "note": "공급지: 쓰는 코드 하나만 보이고 나머지는 바꾸기로 접음"
+  "version": "2026122856",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/a46fe9d55dd1adf8e291a5bd415e7b0a9de26f16/orderhub_update.zip",
+  "note": "공급지 코드: 고르면 카드에 바로 반영, 계약승인번호를 잘못 넣으면 막음"
 }
