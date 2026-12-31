@@ -1,5 +1,5 @@
 {
-  "version": "2026122867",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/e67d99ac5de894316d725f7e471ca6d0203efadf/orderhub_update.zip",
-  "note": "송장: 주문번호 더 위로, 안심번호(050) 그대로 표시"
+  "version": "2026122868",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/64a41af3767f87ee3d08cfc4f7d03e69f4df1c1a/orderhub_update.zip",
+  "note": "송장: 받는분 주소 크게(12pt 굵게)"
 }
