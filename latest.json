@@ -1,5 +1,5 @@
 {
-  "version": "2026122869",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/138d374386fa64aa7abdaba367c5b3c7bbbb3e58/orderhub_update.zip",
-  "note": "선택 송장 출력·주문삭제 버튼 (오늘 주문 줄), 삭제는 우리 목록에서만"
+  "version": "2026122870",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/b05dc00885586017a90f3141ade41aa937361f6d/orderhub_update.zip",
+  "note": "선택 송장 전송 버튼 (쇼핑몰 발송처리)"
 }
