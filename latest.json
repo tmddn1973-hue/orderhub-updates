@@ -1,5 +1,5 @@
 {
-  "version": "2026122872",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/af30943dc1c1efa9f2428081b948616dc5793cbc/orderhub_update.zip",
-  "note": "실시간 순위 추적(검색어·상품 사진·이름, 오늘~30일), 재고 현황(스마트스토어 보기만)"
+  "version": "2026122873",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/405315e488ea079e42baece1afdcdf019777df4d/orderhub_update.zip",
+  "note": "순위 추적: 네이버 쇼핑 검색 API 종료 안내, 키 칸 없앰"
 }
