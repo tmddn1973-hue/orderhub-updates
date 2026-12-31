@@ -1,5 +1,5 @@
 {
-  "version": "2026122863",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/202675dc02a46a2de1742cbe5455b0fe4aa84455/orderhub_update.zip",
-  "note": "스마트스토어 주문 하나만 가져오기 (진짜 1건)"
+  "version": "2026122864",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/56d75820a0df7471439d9cfbfea1f331958c9dd2/orderhub_update.zip",
+  "note": "송장: 보내는분 이름 그대로, 주문번호 위치, 긴 메모·상품명 맞춤"
 }
