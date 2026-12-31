@@ -1,5 +1,5 @@
 {
-  "version": "2026122864",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/56d75820a0df7471439d9cfbfea1f331958c9dd2/orderhub_update.zip",
-  "note": "송장: 보내는분 이름 그대로, 주문번호 위치, 긴 메모·상품명 맞춤"
+  "version": "2026122865",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/82f1c20e197377d8d2e5378205fc663d7a0833bc/orderhub_update.zip",
+  "note": "우체국 송장: 접수 안 된 주문은 출력에서 뺌"
 }
