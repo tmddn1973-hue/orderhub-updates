@@ -1,5 +1,5 @@
 {
-  "version": "2026122861",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/ca15aa2a0613f9beb4f930eb91a7cb948d2ded74/orderhub_update.zip",
-  "note": "직접 넣은 주문 송장 출력, 확인 단계 화면 안으로"
+  "version": "2026122862",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/275585bb636cd16e14cb1c0b109ff2c236ca5ac7/orderhub_update.zip",
+  "note": "직접 넣은 주문 삭제"
 }
