@@ -1,5 +1,5 @@
 {
-  "version": "2026122878",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/f9797e4b39d53c93864bc57c7ff87dc06dde389c/orderhub_update.zip",
-  "note": "재고 현황도 메뉴·첫 화면에서 뺌(배송만)"
+  "version": "2026122879",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/ffeed064993e3ded9c0d02564a62641fce64e7d0/orderhub_update.zip",
+  "note": "첫 화면 배송 공지: 직접 넣은 공지 돌아가며 보기, 스마트스토어·쿠팡 판매자센터 바로가기"
 }
