@@ -1,5 +1,5 @@
 {
-  "version": "2026122873",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/405315e488ea079e42baece1afdcdf019777df4d/orderhub_update.zip",
-  "note": "순위 추적: 네이버 쇼핑 검색 API 종료 안내, 키 칸 없앰"
+  "version": "2026122874",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/88d287957e5fdd3fe170760ec1afdbd2cdfe3f0f/orderhub_update.zip",
+  "note": "순위 추적: 검색 API 키 칸 다시(선택), 연결 확인 버튼"
 }
