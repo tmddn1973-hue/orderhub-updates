@@ -1,5 +1,5 @@
 {
-  "version": "2026122870",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/b05dc00885586017a90f3141ade41aa937361f6d/orderhub_update.zip",
-  "note": "선택 송장 전송 버튼 (쇼핑몰 발송처리)"
+  "version": "2026122871",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/8ccf663cdfbb9905986c5f73b255418675ea5818/orderhub_update.zip",
+  "note": "관리자 페이지 20곳+펼치기, 재고 현황(준비 중), 주문표 한 줄, 엑셀 수동 양식·업로드, 송장 다시 출력, 배송 조회 삭제·택배 현재 위치, 반품 찾기·집하지시"
 }
