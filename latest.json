@@ -1,5 +1,5 @@
 {
-  "version": "2026122877",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/5b994f7f0375902683f6455f1ef2c2f56dd5b46e/orderhub_update.zip",
-  "note": "실시간 순위 추적을 메뉴·첫 화면에서 뺌(송장만)"
+  "version": "2026122878",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/f9797e4b39d53c93864bc57c7ff87dc06dde389c/orderhub_update.zip",
+  "note": "재고 현황도 메뉴·첫 화면에서 뺌(배송만)"
 }
