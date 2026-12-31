@@ -1,5 +1,5 @@
 {
-  "version": "2026122865",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/82f1c20e197377d8d2e5378205fc663d7a0833bc/orderhub_update.zip",
-  "note": "우체국 송장: 접수 안 된 주문은 출력에서 뺌"
+  "version": "2026122866",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/7bdac658368fa9837fc66ba59485ff2136bddfb3/orderhub_update.zip",
+  "note": "발송 끝난 주문 손님 정보 한 번에 지우기"
 }
