@@ -1,5 +1,5 @@
 {
-  "version": "2026122862",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/275585bb636cd16e14cb1c0b109ff2c236ca5ac7/orderhub_update.zip",
-  "note": "직접 넣은 주문 삭제"
+  "version": "2026122863",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/202675dc02a46a2de1742cbe5455b0fe4aa84455/orderhub_update.zip",
+  "note": "스마트스토어 주문 하나만 가져오기 (진짜 1건)"
 }
