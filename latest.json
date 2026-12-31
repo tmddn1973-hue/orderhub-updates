@@ -1,5 +1,5 @@
 {
-  "version": "2026122876",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/b327b57bffeab7c7879616efc5ade93d42208e35/orderhub_update.zip",
-  "note": "순위 추적: 오늘 순위 손으로 넣기(직원도), 사진·상품명 스마트스토어에서 불러오기"
+  "version": "2026122877",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/5b994f7f0375902683f6455f1ef2c2f56dd5b46e/orderhub_update.zip",
+  "note": "실시간 순위 추적을 메뉴·첫 화면에서 뺌(송장만)"
 }
