@@ -1,5 +1,5 @@
 {
-  "version": "2026122866",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/7bdac658368fa9837fc66ba59485ff2136bddfb3/orderhub_update.zip",
-  "note": "발송 끝난 주문 손님 정보 한 번에 지우기"
+  "version": "2026122867",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/e67d99ac5de894316d725f7e471ca6d0203efadf/orderhub_update.zip",
+  "note": "송장: 주문번호 더 위로, 안심번호(050) 그대로 표시"
 }
