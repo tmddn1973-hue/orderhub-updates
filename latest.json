@@ -1,5 +1,5 @@
 {
-  "version": "2026122868",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/64a41af3767f87ee3d08cfc4f7d03e69f4df1c1a/orderhub_update.zip",
-  "note": "송장: 받는분 주소 크게(12pt 굵게)"
+  "version": "2026122869",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/138d374386fa64aa7abdaba367c5b3c7bbbb3e58/orderhub_update.zip",
+  "note": "선택 송장 출력·주문삭제 버튼 (오늘 주문 줄), 삭제는 우리 목록에서만"
 }
