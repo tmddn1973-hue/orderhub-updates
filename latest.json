@@ -1,5 +1,5 @@
 {
-  "version": "2026122871",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/8ccf663cdfbb9905986c5f73b255418675ea5818/orderhub_update.zip",
-  "note": "관리자 페이지 20곳+펼치기, 재고 현황(준비 중), 주문표 한 줄, 엑셀 수동 양식·업로드, 송장 다시 출력, 배송 조회 삭제·택배 현재 위치, 반품 찾기·집하지시"
+  "version": "2026122872",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/af30943dc1c1efa9f2428081b948616dc5793cbc/orderhub_update.zip",
+  "note": "실시간 순위 추적(검색어·상품 사진·이름, 오늘~30일), 재고 현황(스마트스토어 보기만)"
 }
