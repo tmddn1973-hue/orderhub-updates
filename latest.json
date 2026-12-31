@@ -1,5 +1,5 @@
 {
-  "version": "2026122880",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/2a5db90eed560c5d81b2c95666ff6dc7e4e3a582/orderhub_update.zip",
-  "note": "오늘 꼭 보낼 주문, 포장 목록, 거래처별 발송 정산(요금 칸), 제주·울릉 표시, 멈춘 택배(인증키 칸)"
+  "version": "2026122881",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/05c30d404b9699744fa0b207f0aa0a684a37e55d/orderhub_update.zip",
+  "note": "톡톡 바로 열기: 고객 문의·첫 화면 버튼, 주소는 고객 문의 화면에서 저장"
 }
