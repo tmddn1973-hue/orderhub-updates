@@ -1,5 +1,5 @@
 {
-  "version": "2026122881",
-  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/05c30d404b9699744fa0b207f0aa0a684a37e55d/orderhub_update.zip",
-  "note": "톡톡 바로 열기: 고객 문의·첫 화면 버튼, 주소는 고객 문의 화면에서 저장"
+  "version": "2026122882",
+  "url": "https://raw.githubusercontent.com/tmddn1973-hue/orderhub-updates/6afbcf3ec09f49f5f198ec99a55d6012932d569b/orderhub_update.zip",
+  "note": "첫 화면에서 '오늘 꼭 보낼 주문·멈춘 택배' 줄 뺌(스크롤 없음), 주문수집에 '오늘까지' 표시, 배송 조회에 멈춘 택배 버튼"
 }
